@@ -1,0 +1,8 @@
+sources:
+  - id: mof-redbook
+    name: Ministry of Finance - Red Book
+    government_level: federal
+    agency: Ministry of Finance
+    discovery_url: https://www.mof.gov.np/category/redbook/
+    allowed_domains: [mof.gov.np, www.mof.gov.np, giwmscdnone.gov.np]
+    document_types: [red_book]
